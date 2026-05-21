@@ -34,6 +34,9 @@ ecosmartproject/
 ```bash
 git clone --recursive https://github.com/ismail01-jl/EcoSmartProject 
 ```
+```bash
+git clone --recursive https://github.com/ismail01-jl/Backend.git
+```
 If you already cloned without --recursive, run:
 ```bash
 git submodule update --init --recursive
