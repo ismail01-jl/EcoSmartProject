@@ -9,6 +9,8 @@ Both components are managed as Git submodules for clean separation of concerns.
 ---
 
 ## Project Structure
+
+```text
 ecosmartproject/
 │
 ├── Backend/              # FastAPI backend (submodule)
@@ -24,7 +26,7 @@ ecosmartproject/
 ├── docker-compose.yml    # Orchestration for backend + frontend
 ├── README_Docker.md      # Docker-specific instructions
 └── readme.txt            # Additional notes
-
+```
 ---
 
 ## Getting Started
