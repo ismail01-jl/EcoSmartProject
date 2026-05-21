@@ -24,8 +24,7 @@ ecosmartproject/
 │   └── Dockerfile        # Frontend container definition
 │
 ├── docker-compose.yml    # Orchestration for backend + frontend
-├── README_Docker.md      # Docker-specific instructions
-└── readme.txt            # Additional notes
+└── README_Docker.md      # Docker-specific instructions
 ```
 ---
 
