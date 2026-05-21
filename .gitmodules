@@ -1,0 +1,6 @@
+[submodule "Backend"]
+	path = Backend
+	url = https://github.com/ismail01-jl/Backend.git
+[submodule "EcoSmartFrontend"]
+	path = EcoSmartFrontend
+	url = https://github.com/B0uhmid/EcoSmartFrontend.git
